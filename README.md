@@ -1,48 +1,56 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+EXPERIMENT 4.1 
 
-## AIM
-To create the solid model from given drawing and section the solid model
+CUT SECTION OF SOLIDS 
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+AIM: 
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+To sketch the given dimension using fusion 360 software. 
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+REQUIREMENT: 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Autodesk fusion 360 
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+2. Windows 10 
 
-5.	Use inspect feature to measure the dimensions of sketch.
+3. 16 gb of RAM (integrated graphics with more than 1 GB or more) 
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+4. 2.5 mbps or faster download/ 500kbps or faster upload 
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+PROCEDURE: 
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+1. Open a new file and then select sketch icon
 
-7.Use extrude option to convert 3D model from sketch
+2. Select the chosen plane for sketching 
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+3. Use the Line, Circle, Arc, Rectangle, Polygon, and other sketching tools available in Autodesk Fusion 360
+to create the required 2D geometry. Draw each component carefully according to the shape and proportions shown in the given sketch. 
+<img width="715" height="482" alt="edm4 1-1" src="https://github.com/user-attachments/assets/4ebed8d3-5516-423c-aafa-6d8ed6843cc7" />
 
-8.Use revolve option to convert 2D to 3D.
+4. Use sketch modifying features such as Trim, Cut, Mirror, Move, Extend, Offset, and Fillet to edit, modify, and refine the sketch according to the given drawing.
+<img width="385" height="452" alt="edm4 1-2" src="https://github.com/user-attachments/assets/776f3236-4a7e-4aa1-9d33-dc4d28f2a93b" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+5. Use inspect feature to measure the dimensions of sketch.
+<img width="602" height="567" alt="edm4 1-3" src="https://github.com/user-attachments/assets/d7212cfb-22bc-44c3-80ce-520e138cbfc8" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+6. After finishing the sketch use the finish sketch option to finalize the sketch. 
+<img width="386" height="210" alt="edm4 1-4" src="https://github.com/user-attachments/assets/31911c68-464e-494c-b916-1f0154a7ba54" />
 
-## OUTPUT:
 
-## RESULT:
+7. Extrude option to convert the model into a 3d version from sketch
+<img width="425" height="471" alt="edm4 1-5" src="https://github.com/user-attachments/assets/ff224164-d12d-4d3b-bca3-09d651054335" />
 
-Thus, the cut section for solid model is created.
+8. Use revolve option to 2d to 3d
+<img width="425" height="471" alt="edm4 1-5" src="https://github.com/user-attachments/assets/ff224164-d12d-4d3b-bca3-09d651054335" />
+
+INPUT: 
+<img width="997" height="630" alt="edm4 1-6" src="https://github.com/user-attachments/assets/af772fd1-f6ba-45cf-9250-9ef7d2b75517" />
+
+Output:
+<img width="592" height="467" alt="edm4 1-7" src="https://github.com/user-attachments/assets/2af5b243-788a-4310-82cd-0255ea0e91f8" />
+<img width="1495" height="1052" alt="Engineering Drawing_ Experiment 4 1" src="https://github.com/user-attachments/assets/ac71e39f-02b1-4fdf-8d80-ac120dca6fae" />
+
+
+Result: 
+
+Thus we get the given input in 3d.
 
